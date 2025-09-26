@@ -127,7 +127,7 @@ class _lead_pageState extends State<lead_page> {
                       Expanded(child: OutlinedButton(
                        style: ButtonStyle(
 
-                         side: MaterialStateProperty.all(
+                         side: WidgetStateProperty.all(
                            BorderSide(color: Colors.blueAccent,
                            width: 3),
 
@@ -344,7 +344,7 @@ class _lead_pageState extends State<lead_page> {
                  Expanded(child: OutlinedButton(
                      style: ButtonStyle(
 
-                         side: MaterialStateProperty.all(
+                         side: WidgetStateProperty.all(
                            BorderSide(color: Colors.blueAccent,
                                width: 3),
 
